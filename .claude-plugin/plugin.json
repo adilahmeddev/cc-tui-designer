@@ -1,0 +1,6 @@
+{
+  "name": "tui-designer",
+  "version": "0.1.0",
+  "description": "Design terminal user interfaces with Textual and generate runnable TUI mockups",
+  "keywords": ["tui", "textual", "design", "mockup", "terminal", "ui"]
+}
